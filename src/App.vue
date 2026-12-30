@@ -3,9 +3,9 @@
   <v-app class="flex flex-col min-h-screen">
     <Tabs />
     <Cart />
-    <Logo class="max-[1439px]:mt-[60px] lg:-mt-[380px]" />
-    <v-main id="main" class="flex-grow flex items-center">
-      <div class="container inline-block mx-auto">
+    <Logo class="mt-[60px] lg:-mt-[380px]" />
+    <v-main id="main" class="grow flex items-center">
+      <div class="main-container inline-block mx-auto">
         <!-- Fond basé sur l'image de la carte -->
         <div
           class="bg-container"
@@ -19,6 +19,7 @@
         <!-- Formulaire de recherche / affichage de carte -->
         <Form
           id="card-form"
+          class="relative w-[260px] max-w-full mx-auto pb-[60px]"
           v-model="submitTerm"
           @submit="submitForm"
           :validation-schema="validationSchema"
@@ -36,7 +37,7 @@
           <v-slide-y-transition>
             <ul
               v-if="searchCardNames.length"
-              class="autocompletion w-96 rounded bg-light-color border px-3 py-3 space-y-1 absolute z-20"
+              class="autocompletion w-96 rounded-sm bg-light-color border px-3 py-3 space-y-1 absolute z-20"
             >
               <li class="px-1 pt-1 pb-2 font-bold border-b border-gray-200">
                 Affichage de {{ searchCardNames.length }} résultat(s) sur
@@ -53,7 +54,7 @@
             </ul>
           </v-slide-y-transition>
           <el-select
-            class="sets-list font-medievalsharp absolute z-10"
+            class="sets-list font-medievalsharp absolute! w-full! z-10"
             v-model="setTerm"
             filterable
             clearable
@@ -68,13 +69,13 @@
           </el-select>
           <p
             v-if="selectedCardName"
-            class="selected-name text-lg pt-2 absolute"
+            class="selected-name text-lg pt-10 absolute w-max whitespace-nowrap"
           >
             Vous avez sélectionné :
             <span class="font-semibold">{{ selectedCardName }}</span>
           </p>
           <button
-            class="submit-btn bg-primary-color cursor-pointer"
+            class="submit-btn cursor-pointer"
             type="submit"
           >
             Afficher
@@ -285,9 +286,10 @@ body {
   height: 100%;
 }
 
-.container {
+.main-container {
   position: relative;
-  max-width: 100% !important;
+  width: 100%;
+  max-width: 100%;
   height: 680px;
 }
 
@@ -330,12 +332,6 @@ body {
   );
 }
 
-form {
-  margin: 0px auto;
-  padding-bottom: 60px;
-  width: 260px;
-}
-
 /* Liste des sets */
 .sets-list {
   width: 260px;
@@ -376,11 +372,11 @@ form {
 .submit-btn:hover {
   background-color: var(--lighter-primary-color);
 }
-.submit-btn.invalid {
+.submit-btn.invalid,
+.submit-btn.invalid:hover {
   background-color: var(--error-bg-color);
   box-shadow: 0px 5px 0px 0px #e48a93;
-  animation: shake 0.5s;
-  animation-iteration-count: infinite;
+  animation: shake 0.5s infinite;
 }
 @keyframes shake {
   0% {

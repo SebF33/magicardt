@@ -1,8 +1,8 @@
 <!-- Gallery.vue -->
 <template>
-  <div class="container my-8 px-16 sm:px-8">
+  <div class="gallery-container my-20 px-16 sm:px-8">
     <transition name="el-zoom-in-center" appear>
-      <v-banner class="banner mt-12" elevation="10" rounded>
+      <v-banner elevation="5" class="banner mt-12" rounded>
         <transition name="banner-text-transition" mode="out-in">
           <!-- Affichage pour le set -->
           <v-banner-text
@@ -37,13 +37,14 @@
               <div class="w-full md:w-96 px-3">
                 <v-slider
                   v-model="sliderValue"
+                  :min="0"
                   :max="6"
+                  :step="1"
                   :ticks="tickLabels"
                   class="mt-1 text-xs font-oswald"
                   color="darkerPrimary"
-                  hide-details="true"
+                  hide-details
                   show-ticks="always"
-                  step="1"
                   thumb-color="secondary"
                   thumb-size="12"
                   tick-size="1"
@@ -295,6 +296,11 @@ export default {
 
 
 <style scoped>
+.gallery-container {
+  width: 100%;
+  max-width: 100%;
+}
+
 /* Bannière */
 .banner {
   position: relative;
@@ -387,10 +393,20 @@ export default {
   overflow: visible;
 }
 
-.v-slider-track__tick-label {
+:deep(.v-slider-track__tick) {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+:deep(.v-slider-track__tick-label) {
+  margin-top: 10px;
   font-size: 0.65rem;
   line-height: 1;
-  white-space: nowrap;
+}
+
+:deep(.v-slider-track__tick--last) {
+  inset-inline-start: 100% !important;
+  inset-inline-end: auto !important;
 }
 
 .v-slider-thumb {
@@ -448,6 +464,11 @@ export default {
   font-size: 1.2rem;
 }
 
+:deep(.v-pagination__prev .v-btn--disabled),
+:deep(.v-pagination__next .v-btn--disabled) {
+  opacity: 0.35 !important;
+}
+
 /* Cartes */
 .card {
   display: block;
@@ -499,8 +520,6 @@ a.block:hover .card {
 @media (max-width: 640px) {
   :deep(.v-slider-track__tick-label) {
     font-size: 0.6rem;
-    line-height: 1;
-    white-space: nowrap;
     transform: translateY(-2px);
   }
 

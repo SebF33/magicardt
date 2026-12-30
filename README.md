@@ -1,5 +1,6 @@
 # PROJET AVEC FRAMEWORK
-![logo_magicardt](/.github/logo_magicardt.png)
+
+![Logo Magicardt](/.github/logo_magicardt.png)
 
 **Titre : Magicardt**
 
@@ -12,6 +13,7 @@ Rechercher des cartes Magic : L'Assemblée et organiser une liste de celles-ci �
 
 
 ## :link: Liens
+
 :earth_africa: **Site web :** https://sebf33.github.io/magicardt
 
 :clapper: **Démo :** https://youtu.be/wl5Ld7shHVw
@@ -20,16 +22,31 @@ Rechercher des cartes Magic : L'Assemblée et organiser une liste de celles-ci �
 
 
 ## :computer: Développement
+
 **Description technique :** Consommation d'une API sur une SPA (“Single Page Application”) avec un framework front-end et les librairies associées.
 
 **Langage :** JavaScript.
 
-[![Vue.js](/.github/Vue.js.png)](https://vuejs.org) [![Pinia](/.github/Pinia.png)](https://pinia.vuejs.org) [![Vuetify](/.github/Vuetify.png)](https://vuetifyjs.com) [![VeeValidate](/.github/VeeValidate.png)](https://vee-validate.logaretm.com) [![Vite](/.github/Vite.png)](https://vitejs.dev) [![Zod](/.github/Zod.png)](https://github.com/colinhacks/zod) [![Axios](/.github/Axios.png)](https://axios-http.com) [![RxDB](/.github/RxDB.png)](https://rxdb.info) [![Tailwind CSS](/.github/Tailwind_CSS.png)](https://tailwindcss.com) [![Element](/.github/Element.png)](https://element-plus.org/en-US/) [![html2canvas](/.github/html2canvas.png)](https://html2canvas.hertzen.com) [![jsPDF](/.github/jsPDF.png)](https://parall.ax/products/jspdf)
+[![Node.js](/.github/Node.js.png)](https://nodejs.org)
+[![Vue.js](/.github/Vue.js.png)](https://vuejs.org)
+[![Pinia](/.github/Pinia.png)](https://pinia.vuejs.org)
+[![Vuetify](/.github/Vuetify.png)](https://vuetifyjs.com)
+[![VeeValidate](/.github/VeeValidate.png)](https://vee-validate.logaretm.com)
+[![Vite](/.github/Vite.png)](https://vitejs.dev)
+[![Zod](/.github/Zod.png)](https://github.com/colinhacks/zod)
+[![Axios](/.github/Axios.png)](https://axios-http.com)
+[![RxDB](/.github/RxDB.png)](https://rxdb.info)
+[![Tailwind CSS](/.github/Tailwind_CSS.png)](https://tailwindcss.com)
+[![Element](/.github/Element.png)](https://element-plus.org/en-US/)
+[![html2canvas-pro](/.github/html2canvas-pro.png)](https://yorickshan.github.io/html2canvas-pro)
+[![jsPDF](/.github/jsPDF.png)](https://parall.ax/products/jspdf)
 
 :toolbox: **Technologies :**
+
+- [Node.js 24](https://nodejs.org/fr/download)
 - [Vue.js 3](https://vuejs.org/guide/introduction.html)
 - [Pinia](https://pinia.vuejs.org/introduction.html)
-- [Vuetify 3](https://next.vuetifyjs.com/en/getting-started/installation)
+- [Vuetify 4](https://next.vuetifyjs.com/en/getting-started/installation)
 - [VeeValidate 4](https://vee-validate.logaretm.com/v4/guide/overview)
 - [Vite](https://vitejs.dev/guide)
 - [Zod](https://vee-validate.logaretm.com/v4/integrations/zod-schema-validation)
@@ -38,7 +55,7 @@ Rechercher des cartes Magic : L'Assemblée et organiser une liste de celles-ci �
 - [Tailwind CSS](https://tailwindcss.com/docs/guides/vite)
 - [Element Plus](https://element-plus.org/en-US/guide/installation.html)
 - [ExcellentExport.js](https://github.com/jmaister/excellentexport)
-- [html2canvas](https://html2canvas.hertzen.com/documentation)
+- [html2canvas-pro](https://yorickshan.github.io/html2canvas-pro/getting-started.html)
 - [jsPDF](https://rawgit.com/MrRio/jsPDF/master/docs/index.html)
 
 

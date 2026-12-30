@@ -3,7 +3,7 @@
   <transition name="el-zoom-in-center" appear>
     <div class="tabs-container">
       <!-- Onglets -->
-      <v-sheet elevation="14" class="tabs-sheet relative pa-0">
+      <v-sheet elevation="5" class="tabs-sheet relative pa-0">
         <v-tabs
           bg-color="primary-color"
           slider-color="primary-color"

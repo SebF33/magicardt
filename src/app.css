@@ -1,6 +1,91 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" important;
+
+@theme inline {
+  /* Couleurs */
+  --color-primary-color: var(--primary-color);
+  --color-lighter-primary-color: var(--lighter-primary-color);
+  --color-lightest-primary-color: var(--lightest-primary-color);
+  --color-darker-primary-color: var(--darker-primary-color);
+  --color-secondary-color: var(--secondary-color);
+  --color-tertiary-color: var(--tertiary-color);
+  --color-light-color: var(--light-color);
+  --color-error-color: var(--error-color);
+  --color-error-bg-color: var(--error-bg-color);
+  --color-success-color: var(--success-color);
+  --color-success-bg-color: var(--success-bg-color);
+
+  /* Polices */
+  --font-magic: "Magic";
+  --font-medievalsharp: "MedievalSharp";
+  --font-oswald: "Oswald";
+}
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-sm: 36rem;  /* 576px */
+  --breakpoint-md: 60rem;  /* 960px */
+  --breakpoint-lg: 90rem;  /* 1440px */
+  --breakpoint-xl: 80rem;  /* 1280px */
+  --breakpoint-2xl: 96rem; /* 1536px */
+}
+
+/* Legacy percentage spacing */
+@utility pb-0/1 {
+  padding-bottom: 0%;
+}
+
+@utility pb-1/4 {
+  padding-bottom: 25%;
+}
+
+@utility pb-1/2 {
+  padding-bottom: 50%;
+}
+
+@utility pb-3/4 {
+  padding-bottom: 75%;
+}
+
+@utility pb-1/1 {
+  padding-bottom: 100%;
+}
+
+@utility pb-5/4 {
+  padding-bottom: 125%;
+}
+
+@utility pb-3/2 {
+  padding-bottom: 150%;
+}
+
+@utility pb-2/1 {
+  padding-bottom: 200%;
+}
+
+/* Compatibilité Tailwind CSS 3 */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-gray-400);
+  }
+
+  dialog {
+    margin: auto;
+  }
+}
 
 /* 🎨 Palette */
 :root {

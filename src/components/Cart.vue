@@ -1,7 +1,7 @@
 <!-- Cart.vue -->
 <template>
   <div
-    class="cart-container w-full min-h-96 max-w-[440px] relative max-[1439px]:top-[20px] max-[1439px]:mx-auto lg:top-[-26px] lg:ml-auto lg:mr-8 flex flex-col"
+    class="cart-container relative flex flex-col w-full min-h-96 max-w-[440px] top-[20px] mx-auto lg:top-[-26px] lg:ml-auto lg:mr-8"
   >
     <transition name="slide-fade" appear>
       <img
@@ -38,7 +38,7 @@
           <template #default="scope">
             <transition name="el-zoom-in-center" appear>
               <a
-                class="miniature rounded-sm cursor-pointer"
+                class="miniature rounded-xs cursor-pointer"
                 @click="setClick(scope.row.card_id)"
               >
                 <img

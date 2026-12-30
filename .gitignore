@@ -1,10 +1,10 @@
 # Various
 desktop.ini
-node_modules
+node_modules/
 TO_DO_LIST.md
 
 # Dist
-dist
+dist/
 
 # Editor
 .vscode/*

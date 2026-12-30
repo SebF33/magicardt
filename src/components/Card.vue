@@ -193,7 +193,7 @@
 <script>
 import { computed, onMounted, ref } from "vue";
 import { createFadedImage } from "../utils/createFadedImage";
-import html2canvas from "html2canvas";
+import html2canvas from "html2canvas-pro";
 import iconAsset from "../assets/icon.png";
 import { jsPDF } from "jspdf";
 import { replaceCardSymbolsWithImg } from "../utils/replaceCardSymbolsWithImg";

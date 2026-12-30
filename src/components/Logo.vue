@@ -1,5 +1,5 @@
 <template>
-  <div class="inline-block flex justify-center">
+  <div class="flex justify-center">
     <transition name="bounce" appear>
       <a
         class="w-48"
