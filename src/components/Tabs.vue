@@ -5,8 +5,8 @@
       <!-- Onglets -->
       <v-sheet elevation="5" class="tabs-sheet relative pa-0">
         <v-tabs
-          bg-color="primary-color"
-          slider-color="primary-color"
+          bg-color="primary"
+          slider-color="primary"
           center-active
           show-arrows="always"
           next-icon="mdi-arrow-right-bold-box-outline"
@@ -217,6 +217,11 @@ export default {
 .tabs-bar {
   width: 100%;
   justify-content: flex-start;
+}
+
+.tabs-bar :deep(.v-slide-group__prev .v-icon),
+.tabs-bar :deep(.v-slide-group__next .v-icon) {
+  color: var(--secondary-color) !important;
 }
 
 /* Filtres */
